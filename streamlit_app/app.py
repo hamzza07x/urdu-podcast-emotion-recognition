@@ -195,7 +195,7 @@ def main():
     c3.metric("Mean confidence", f"{df.confidence.mean():.2f}")
 
     st.subheader("Predictions")
-    show_cols = [c for c in ["start_s", "end_s", "speaker", "transcript", "emotion", "confidence"] if c in df.columns]
+    show_cols = [c for c in ["start_s", "end_s", "speaker", "human_transcript", "emotion", "confidence"] if c in df.columns]
     st.dataframe(df[show_cols], width="stretch", height=320)
     st.download_button("Download predictions as CSV",
                        df.to_csv(index=False).encode("utf-8-sig"),
