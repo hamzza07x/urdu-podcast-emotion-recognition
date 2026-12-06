@@ -1,0 +1,4 @@
+cache/xlmr/model_quantized.onnx filter=lfs diff=lfs merge=lfs -text
+cache/e5base/model_quantized.onnx filter=lfs diff=lfs merge=lfs -text
+embeddings/e5.npy filter=lfs diff=lfs merge=lfs -text
+embeddings/tfidf.npz filter=lfs diff=lfs merge=lfs -text
