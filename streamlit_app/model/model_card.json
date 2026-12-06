@@ -1,0 +1,28 @@
+{
+  "model_type": "lr",
+  "encoder": "multilingual-e5-base (XLM-R base, ONNX int8, mean pooled, L2)",
+  "emotions": [
+    "neutral",
+    "anger",
+    "sad",
+    "happy",
+    "hopeful",
+    "sarcastic",
+    "contempt",
+    "excited",
+    "surprise",
+    "sympathetic",
+    "disgust",
+    "fear"
+  ],
+  "C": 0.1,
+  "macro_f1": 0.13466525588870862,
+  "macro_f1_supported": 0.13466525588870862,
+  "uar": 0.2216814003176046,
+  "accuracy": 0.16533279303008813,
+  "n_train_clips": 39842,
+  "n_test_clips": 9871,
+  "n_test_episodes": 61,
+  "trained_on": "human-reviewed 12-class labels, seed-0 train+val episodes",
+  "split": "episode-level, genre-stratified"
+}

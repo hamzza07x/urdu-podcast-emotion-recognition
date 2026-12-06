@@ -1,0 +1,500 @@
+{
+  "trend_qwen": {
+    "Business": {
+      "anger": 0.028,
+      "disgust": 0.0,
+      "fear": 0.003,
+      "happiness": 0.043,
+      "neutral": 0.911,
+      "sadness": 0.013,
+      "surprise": 0.002
+    },
+    "Crime": {
+      "anger": 0.075,
+      "disgust": 0.004,
+      "fear": 0.004,
+      "happiness": 0.009,
+      "neutral": 0.876,
+      "sadness": 0.026,
+      "surprise": 0.006
+    },
+    "Education": {
+      "anger": 0.011,
+      "disgust": 0.0,
+      "fear": 0.005,
+      "happiness": 0.013,
+      "neutral": 0.953,
+      "sadness": 0.011,
+      "surprise": 0.006
+    },
+    "Health": {
+      "anger": 0.054,
+      "disgust": 0.001,
+      "fear": 0.001,
+      "happiness": 0.006,
+      "neutral": 0.919,
+      "sadness": 0.014,
+      "surprise": 0.006
+    },
+    "Information Technology": {
+      "anger": 0.027,
+      "disgust": 0.0,
+      "fear": 0.004,
+      "happiness": 0.003,
+      "neutral": 0.957,
+      "sadness": 0.005,
+      "surprise": 0.003
+    },
+    "Music": {
+      "anger": 0.01,
+      "disgust": 0.0,
+      "fear": 0.006,
+      "happiness": 0.057,
+      "neutral": 0.891,
+      "sadness": 0.033,
+      "surprise": 0.004
+    },
+    "Politics": {
+      "anger": 0.057,
+      "disgust": 0.002,
+      "fear": 0.003,
+      "happiness": 0.017,
+      "neutral": 0.894,
+      "sadness": 0.025,
+      "surprise": 0.003
+    },
+    "Religious": {
+      "anger": 0.084,
+      "disgust": 0.001,
+      "fear": 0.001,
+      "happiness": 0.01,
+      "neutral": 0.882,
+      "sadness": 0.02,
+      "surprise": 0.001
+    },
+    "Showbiz": {
+      "anger": 0.052,
+      "disgust": 0.001,
+      "fear": 0.005,
+      "happiness": 0.051,
+      "neutral": 0.858,
+      "sadness": 0.027,
+      "surprise": 0.007
+    },
+    "Social Cultural Issues": {
+      "anger": 0.062,
+      "disgust": 0.002,
+      "fear": 0.007,
+      "happiness": 0.023,
+      "neutral": 0.865,
+      "sadness": 0.038,
+      "surprise": 0.004
+    },
+    "Sports": {
+      "anger": 0.091,
+      "disgust": 0.004,
+      "fear": 0.0,
+      "happiness": 0.034,
+      "neutral": 0.836,
+      "sadness": 0.026,
+      "surprise": 0.01
+    },
+    "Traveling": {
+      "anger": 0.012,
+      "disgust": 0.0,
+      "fear": 0.0,
+      "happiness": 0.007,
+      "neutral": 0.962,
+      "sadness": 0.006,
+      "surprise": 0.013
+    }
+  },
+  "trend_human7": {
+    "Business": {
+      "anger": 0.041,
+      "disgust": 0.066,
+      "fear": 0.011,
+      "happiness": 0.192,
+      "neutral": 0.62,
+      "sadness": 0.061,
+      "surprise": 0.008
+    },
+    "Crime": {
+      "anger": 0.099,
+      "disgust": 0.065,
+      "fear": 0.015,
+      "happiness": 0.14,
+      "neutral": 0.552,
+      "sadness": 0.085,
+      "surprise": 0.044
+    },
+    "Education": {
+      "anger": 0.0,
+      "disgust": 0.045,
+      "fear": 0.0,
+      "happiness": 0.37,
+      "neutral": 0.403,
+      "sadness": 0.179,
+      "surprise": 0.003
+    },
+    "Health": {
+      "anger": 0.084,
+      "disgust": 0.12,
+      "fear": 0.029,
+      "happiness": 0.105,
+      "neutral": 0.579,
+      "sadness": 0.057,
+      "surprise": 0.026
+    },
+    "Information Technology": {
+      "anger": 0.027,
+      "disgust": 0.047,
+      "fear": 0.008,
+      "happiness": 0.138,
+      "neutral": 0.67,
+      "sadness": 0.053,
+      "surprise": 0.057
+    },
+    "Music": {
+      "anger": 0.0,
+      "disgust": 0.095,
+      "fear": 0.003,
+      "happiness": 0.291,
+      "neutral": 0.535,
+      "sadness": 0.063,
+      "surprise": 0.012
+    },
+    "Politics": {
+      "anger": 0.063,
+      "disgust": 0.096,
+      "fear": 0.007,
+      "happiness": 0.113,
+      "neutral": 0.648,
+      "sadness": 0.059,
+      "surprise": 0.015
+    },
+    "Religious": {
+      "anger": 0.071,
+      "disgust": 0.081,
+      "fear": 0.002,
+      "happiness": 0.09,
+      "neutral": 0.717,
+      "sadness": 0.036,
+      "surprise": 0.004
+    },
+    "Showbiz": {
+      "anger": 0.041,
+      "disgust": 0.081,
+      "fear": 0.004,
+      "happiness": 0.212,
+      "neutral": 0.551,
+      "sadness": 0.085,
+      "surprise": 0.026
+    },
+    "Social Cultural Issues": {
+      "anger": 0.075,
+      "disgust": 0.089,
+      "fear": 0.015,
+      "happiness": 0.134,
+      "neutral": 0.573,
+      "sadness": 0.088,
+      "surprise": 0.027
+    },
+    "Sports": {
+      "anger": 0.192,
+      "disgust": 0.079,
+      "fear": 0.01,
+      "happiness": 0.282,
+      "neutral": 0.268,
+      "sadness": 0.146,
+      "surprise": 0.022
+    },
+    "Traveling": {
+      "anger": 0.011,
+      "disgust": 0.026,
+      "fear": 0.0,
+      "happiness": 0.291,
+      "neutral": 0.573,
+      "sadness": 0.074,
+      "surprise": 0.024
+    }
+  },
+  "permutation_qwen": {
+    "observed_max_js": 0.04598901601906789,
+    "p_value": 0.3676323676323676,
+    "null_mean": 0.042552408752050075,
+    "null_p95": 0.0770977735303806,
+    "top_pairs": [
+      {
+        "a": "Music",
+        "b": "Religious",
+        "js": 0.04598901601906789
+      },
+      {
+        "a": "Crime",
+        "b": "Music",
+        "js": 0.04403949854689809
+      },
+      {
+        "a": "Crime",
+        "b": "Traveling",
+        "js": 0.033779433200921256
+      },
+      {
+        "a": "Religious",
+        "b": "Traveling",
+        "js": 0.032735091280779435
+      },
+      {
+        "a": "Education",
+        "b": "Religious",
+        "js": 0.030921444080355666
+      },
+      {
+        "a": "Crime",
+        "b": "Education",
+        "js": 0.02906559503245428
+      },
+      {
+        "a": "Sports",
+        "b": "Traveling",
+        "js": 0.029014815793369432
+      },
+      {
+        "a": "Social Cultural Issues",
+        "b": "Traveling",
+        "js": 0.028925594129685837
+      }
+    ]
+  },
+  "permutation_human": {
+    "observed_max_js": 0.18140400586172917,
+    "p_value": 0.6163836163836164,
+    "null_mean": 0.22781858993969553,
+    "null_p95": 0.42449746957706763,
+    "top_pairs": [
+      {
+        "a": "Education",
+        "b": "Religious",
+        "js": 0.18140400586172917
+      },
+      {
+        "a": "Crime",
+        "b": "Education",
+        "js": 0.16992700224688592
+      },
+      {
+        "a": "Education",
+        "b": "Health",
+        "js": 0.168127486037062
+      },
+      {
+        "a": "Education",
+        "b": "Politics",
+        "js": 0.16157008490077612
+      },
+      {
+        "a": "Education",
+        "b": "Social Cultural Issues",
+        "js": 0.1390926770363063
+      },
+      {
+        "a": "Crime",
+        "b": "Music",
+        "js": 0.11659673115721474
+      },
+      {
+        "a": "Business",
+        "b": "Education",
+        "js": 0.11045598092968158
+      },
+      {
+        "a": "Education",
+        "b": "Information Technology",
+        "js": 0.10200000078590572
+      }
+    ]
+  },
+  "qwen_human_divergence": [
+    {
+      "genre": "Education",
+      "js_divergence": 0.3189686469417691,
+      "qwen_neutral": 0.9470198675496688,
+      "human_neutral": 0.4105960264900662,
+      "n_episodes": 2
+    },
+    {
+      "genre": "Sports",
+      "js_divergence": 0.2085665984136208,
+      "qwen_neutral": 0.8570029382957884,
+      "human_neutral": 0.3777994157740993,
+      "n_episodes": 7
+    },
+    {
+      "genre": "Traveling",
+      "js_divergence": 0.19896521033488979,
+      "qwen_neutral": 0.9659090909090909,
+      "human_neutral": 0.5819209039548022,
+      "n_episodes": 1
+    },
+    {
+      "genre": "Showbiz",
+      "js_divergence": 0.15110751901759212,
+      "qwen_neutral": 0.8704545454545455,
+      "human_neutral": 0.5127768313458262,
+      "n_episodes": 28
+    },
+    {
+      "genre": "Health",
+      "js_divergence": 0.14937932473940432,
+      "qwen_neutral": 0.9316730523627076,
+      "human_neutral": 0.6007628734901462,
+      "n_episodes": 10
+    },
+    {
+      "genre": "Information Technology",
+      "js_divergence": 0.14792180493664378,
+      "qwen_neutral": 0.9501718213058419,
+      "human_neutral": 0.6352739726027398,
+      "n_episodes": 4
+    },
+    {
+      "genre": "Business",
+      "js_divergence": 0.14189071751309032,
+      "qwen_neutral": 0.9378553484067169,
+      "human_neutral": 0.618375955707883,
+      "n_episodes": 52
+    },
+    {
+      "genre": "Music",
+      "js_divergence": 0.13667066890134977,
+      "qwen_neutral": 0.8982456140350877,
+      "human_neutral": 0.5709342560553633,
+      "n_episodes": 2
+    },
+    {
+      "genre": "Crime",
+      "js_divergence": 0.12987303243718662,
+      "qwen_neutral": 0.8701594533029613,
+      "human_neutral": 0.5494880546075085,
+      "n_episodes": 10
+    },
+    {
+      "genre": "Social Cultural Issues",
+      "js_divergence": 0.1278651517471123,
+      "qwen_neutral": 0.8750632271117855,
+      "human_neutral": 0.5481631962078889,
+      "n_episodes": 31
+    },
+    {
+      "genre": "Politics",
+      "js_divergence": 0.11113695448132174,
+      "qwen_neutral": 0.9081540149816308,
+      "human_neutral": 0.6405077899596077,
+      "n_episodes": 140
+    },
+    {
+      "genre": "Religious",
+      "js_divergence": 0.09023991676673963,
+      "qwen_neutral": 0.8767348859091978,
+      "human_neutral": 0.689728453364817,
+      "n_episodes": 17
+    }
+  ],
+  "permutation_qwen_min5": {
+    "observed_max_js": 0.020984337916477292,
+    "p_value": 0.014985014985014986,
+    "null_mean": 0.008879684163871207,
+    "null_p95": 0.01648983929357019,
+    "top_pairs": [
+      {
+        "a": "Religious",
+        "b": "Sports",
+        "js": 0.020984337916477292
+      },
+      {
+        "a": "Crime",
+        "b": "Sports",
+        "js": 0.020168943660036086
+      },
+      {
+        "a": "Religious",
+        "b": "Showbiz",
+        "js": 0.018967956212931597
+      },
+      {
+        "a": "Health",
+        "b": "Sports",
+        "js": 0.016730617536785578
+      },
+      {
+        "a": "Crime",
+        "b": "Showbiz",
+        "js": 0.01593620301805774
+      },
+      {
+        "a": "Politics",
+        "b": "Sports",
+        "js": 0.01525662643470861
+      },
+      {
+        "a": "Business",
+        "b": "Crime",
+        "js": 0.01436475874299409
+      },
+      {
+        "a": "Health",
+        "b": "Showbiz",
+        "js": 0.013995410910799548
+      }
+    ]
+  },
+  "permutation_human_min5": {
+    "observed_max_js": 0.07206071215026318,
+    "p_value": 0.07992007992007992,
+    "null_mean": 0.044307741533840685,
+    "null_p95": 0.07874912006125388,
+    "top_pairs": [
+      {
+        "a": "Religious",
+        "b": "Sports",
+        "js": 0.07206071215026318
+      },
+      {
+        "a": "Health",
+        "b": "Sports",
+        "js": 0.06790053192395633
+      },
+      {
+        "a": "Crime",
+        "b": "Sports",
+        "js": 0.05536491782565854
+      },
+      {
+        "a": "Crime",
+        "b": "Religious",
+        "js": 0.054460996010316114
+      },
+      {
+        "a": "Politics",
+        "b": "Sports",
+        "js": 0.0504833473019814
+      },
+      {
+        "a": "Religious",
+        "b": "Showbiz",
+        "js": 0.0473597223126356
+      },
+      {
+        "a": "Business",
+        "b": "Crime",
+        "js": 0.03989829935529215
+      },
+      {
+        "a": "Crime",
+        "b": "Health",
+        "js": 0.03969819755572772
+      }
+    ]
+  }
+}
