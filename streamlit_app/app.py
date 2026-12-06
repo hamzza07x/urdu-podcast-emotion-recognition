@@ -147,7 +147,7 @@ def main():
     up = st.file_uploader("Upload a transcribed episode CSV", type=["csv"])
     demo_mode = st.query_params.get("demo") == "1"
     if up is None and not demo_mode:
-        st.markdown("**Required columns:** `start_s`, `transcript`. "
+        st.markdown("**Required columns:** `start_s`, `human_transcript`. "
                     "Optional: `end_s`, `episode`, `speaker`.")
         return
 
